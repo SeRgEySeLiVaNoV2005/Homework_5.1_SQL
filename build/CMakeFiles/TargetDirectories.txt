@@ -1,0 +1,3 @@
+C:/Users/dog24/Desktop/C++_SQL/build/CMakeFiles/test_sql.dir
+C:/Users/dog24/Desktop/C++_SQL/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/dog24/Desktop/C++_SQL/build/CMakeFiles/ZERO_CHECK.dir

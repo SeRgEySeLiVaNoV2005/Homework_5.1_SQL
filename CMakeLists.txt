@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.11) 
+project(test_sql) 
+set(CMAKE_CXX_STANDARD 20) 
+find_package(PostgreSQL REQUIRED) 
+find_package(libpqxx CONFIG REQUIRED) 
+#include_directories("HeaderFiles")
+add_executable(${PROJECT_NAME} CppFiles/ClientManager.cpp main.cpp) 
+target_link_libraries(${PROJECT_NAME} PRIVATE PostgreSQL::PostgreSQL libpqxx::pqxx) 
